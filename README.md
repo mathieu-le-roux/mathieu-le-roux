@@ -12,12 +12,14 @@ I run enterprise customer success for a living: adoption, value, renewals, the h
 
 ## Selected work
 
-| Project | What it shows |
-|---|---|
-| [**success-lab**](https://github.com/mathieu-le-roux/success-lab) | Post-deployment toolkit for an LLM triage use case: 40-case evaluation, adoption cockpit, update go/no-go gate, handover pack. Runs on air-gapped setups. |
-| [**sonar-voice-feedback**](https://github.com/mathieu-le-roux/sonar-voice-feedback) | Spoken interview to structured product signal, with a quote that must appear word for word, and an evaluation you can rerun. |
+Demos built to show what I can do, with synthetic data and honest limits.
 
-All demo data is synthetic and labelled as such. Limits are written down in each README.
+| Project | What it shows | Skills |
+|---|---|---|
+| [**ai-deployment-success-lab**](https://github.com/mathieu-le-roux/ai-deployment-success-lab) | What happens after an LLM triage demo works: 40-case evaluation, adoption cockpit, update go/no-go gate, handover pack. Runs on air-gapped setups. | LLM APIs (vision, embeddings), RAG, evaluation, local-model swap |
+| [**voice-of-customer-pipeline**](https://github.com/mathieu-le-roux/voice-of-customer-pipeline) | Spoken interview to structured product signal, with a quote that must appear word for word, and an evaluation you can rerun. | Open models (Whisper), diarization, provider adapters, guardrails |
+
+More coming: a weld non-conformity triage case study on Mistral APIs.
 
 ## How I work
 

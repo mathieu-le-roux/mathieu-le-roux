@@ -1,36 +1,61 @@
-# Hi, I'm Mathieu 👋
+# Mathieu Le Roux
 
-**Customer Success leader in Paris. I build the tools I wish my team had.**
+**I take enterprise AI from pilot to production, and I build the evals and tooling that prove it worked.**
 
-I run enterprise customer success for a living: adoption, value, renewals, the hard conversations. Over the years that turned into a habit of prototyping the missing pieces myself, from a customer-signal engine to an internal operating system for a CSM team. This is where those prototypes live.
+Principal Customer Success Manager at LinkedIn, in Paris. I deploy AI products with large enterprises across EMEA, from the first pilot to the renewal. For more than ten years I have worked where customers meet AI: conversational AI at iAdvize, a speech-to-text feedback pipeline at Google, a Voice of Customer program built from zero at Qonto. I build what I need to do that job well. This is where the public part lives.
 
-## What I work on
-
-- **Post-deployment success for AI.** Most AI projects are judged six months after launch, not at the demo. I work on what happens then: adoption, evaluation gates, drift, update decisions, handover.
-- **Voice of customer.** Turning what customers say, in text or in voice, into signals a team can trust and act on.
-- **Customer success operations.** Playbooks, health scoring and tooling for enterprise CS teams.
+---
 
 ## Selected work
 
-Demos built to show what I can do, with synthetic data and honest limits.
+### [ai-deployment-success-lab](https://github.com/mathieu-le-roux/ai-deployment-success-lab) · what happens after the AI demo works
 
-| Project | What it shows | Skills |
-|---|---|---|
-| [**ai-deployment-success-lab**](https://github.com/mathieu-le-roux/ai-deployment-success-lab) | What happens after an LLM triage demo works: 40-case evaluation, adoption cockpit, update go/no-go gate, handover pack. Runs on air-gapped setups. | LLM APIs (vision, embeddings), RAG, evaluation, local-model swap |
-| [**voice-of-customer-pipeline**](https://github.com/mathieu-le-roux/voice-of-customer-pipeline) | Spoken interview to structured product signal, with a quote that must appear word for word, and an evaluation you can rerun. | Open models (Whisper), diarization, provider adapters, guardrails |
+A triage assistant for non-conformance reports at a fictional naval and aerospace manufacturer, built for closed, air-gapped sites. Plus everything a customer needs after go-live.
 
-More coming: a weld non-conformity triage case study on Mistral APIs.
+- **Evaluation bench.** 5 models, 3 of them from Mistral, on 40 cases. The go/no-go gates were written before the first run, with 95% Wilson intervals. On draft labels, no model clears the critical-recall gate (95% minimum; best result 87.5%). The verdict is NO-GO, and the lab says so.
+- **Update gate.** A computed go/no-go before any model change reaches production.
+- **Adoption cockpit and handover pack.** Health, value and adoption views. Model fingerprints, a rollback plan, and a telemetry charter that ships counts only: never photos, names or part numbers.
+- **Air-gap ready.** Swap the Mistral API for any local OpenAI-compatible server by changing one variable.
+
+`Python` `RAG` `vision + embeddings` `JSON schema` `React`
+
+### [voice-of-customer-pipeline](https://github.com/mathieu-le-roux/voice-of-customer-pipeline) · a spoken interview, turned into a signal a team can trust
+
+Audio → local Whisper transcript → speaker turns → prosody hints → a JSON signal with a closed taxonomy → digest and ticket payloads.
+
+- **Quote guardrail.** Every quote must appear word for word in the customer's own speech. If not, the model retries once, then the clip is flagged for review.
+- **Measured, not claimed.** On 24 synthetic clips, one run of Mistral Small lifts theme accuracy from 75% to 95.8% and feature-request accuracy from 85% to 100% over a rules baseline. It does no better on sentiment. Both results are in the table, with the limits.
+- **Swappable providers.** Rules, Mistral or OpenAI behind one interface. Open models run locally.
+
+`faster-whisper` `diarization` `prosody` `guardrails` `evaluation`
+
+### CSM OS · an AI-native operating system for customer success (case study)
+
+Built in about three months, around my own book of enterprise accounts. Every weekday at 08:00 it reads 14 types of sources, rebuilds one dated context per account and prepares the day: briefs, drafts and decks. Routines, roles and skills, not one big prompt.
+
+- **The model writes, the code counts.** A fact gate checks every number, link and name against the run's facts. On its first pass it refused 4 rewrites out of 20; once fixed, 20 out of 20 went through.
+- **Read wide, write narrow.** It reads everything but writes only drafts and its own records. Sending to customers, writing to systems of record and estimating are out by design.
+- **Built like a product.** A React and TypeScript console (about 42,000 lines, 454 tests), a Python engine (about 13,000 lines) and a spec of nearly 20,000 lines.
+
+The code stays private because it runs on company data. The build story is [on LinkedIn](https://www.linkedin.com/in/mathieuleroux/recent-activity/all/).
+
+---
 
 ## How I work
 
-- Fix the success criteria *before* running the model.
-- Report what failed next to what worked.
-- Keep the human in the loop where the stakes are real.
+- **Fix the gates before the run.** Success criteria are written before any model call. A model that misses them does not ship.
+- **The model writes, the code counts.** Numbers, rankings and citations are checked by code, not by the model.
+- **Report what failed next to what worked.** When I change a metric, I write down why and keep the old one on record.
+- **Keep a human where the stakes are real.** The system drafts and cites. A person decides.
 
 ## Background
 
-Customer Success at LinkedIn (enterprise accounts) · Voice of Customer program at Qonto · earlier roles at Google and iAdvize · GTM launch of Talent Insights in France and Africa.
+- **LinkedIn** · Principal CSM, enterprise AI deployment across EMEA · member of the Global AI Council · earlier, launched Talent Insights in France and Africa
+- **Qonto** · built the Voice of Customer program from zero, reporting to the COO, from Series C to Series D
+- **Google** · speech-to-text feedback pipeline, Voice of Customer for EMEA
+- **iAdvize** · conversational AI insights; shipped an automatic conversation-quality score to 300+ customers
+- Earlier at **Amazon**
 
-## Say hello
+## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/mathieuleroux) · Paris, France
+[LinkedIn](https://www.linkedin.com/in/mathieuleroux) · Paris, France · English and French

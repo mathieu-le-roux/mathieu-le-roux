@@ -8,9 +8,11 @@ Principal Customer Success Manager at LinkedIn, in Paris. I deploy AI products w
 
 ## Selected work
 
+> **What is fictional.** These are demos I built to test Mistral models and APIs on imagined use cases. I do not work in manufacturing, and no real customer, employer or data appears in them. The CSM OS case study below is the one real system.
+
 ### [ai-deployment-success-lab](https://github.com/mathieu-le-roux/ai-deployment-success-lab) · what happens after the AI demo works
 
-A triage assistant for non-conformance reports at a fictional naval and aerospace manufacturer, built for closed, air-gapped sites. Plus everything a customer needs after go-live.
+A triage assistant for non-conformance reports at an imagined naval and aerospace manufacturer (a scenario I made up to test the models), built for closed, air-gapped sites. Plus everything a customer needs after go-live.
 
 - **Evaluation bench.** 5 models, 3 of them from Mistral, on 40 cases. The go/no-go gates were written before the first run, with 95% Wilson intervals. On draft labels, no model clears the critical-recall gate (95% minimum; best result 87.5%). The verdict is NO-GO, and the lab says so.
 - **Update gate.** A computed go/no-go before any model change reaches production.

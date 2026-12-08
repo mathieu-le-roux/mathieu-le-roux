@@ -14,7 +14,6 @@ I run enterprise customer success for a living: adoption, value, renewals, the h
 
 | Project | What it shows |
 |---|---|
-| [**VIGIE**](https://github.com/mathieu-le-roux/vigie) | A fictional case study: weld non-conformity triage built on Mistral APIs (OCR, voice, LLM), with a ground-truth benchmark and a public results page. |
 | [**success-lab**](https://github.com/mathieu-le-roux/success-lab) | Post-deployment toolkit for an LLM triage use case: 40-case evaluation, adoption cockpit, update go/no-go gate, handover pack. Runs on air-gapped setups. |
 | [**sonar-voice-feedback**](https://github.com/mathieu-le-roux/sonar-voice-feedback) | Spoken interview to structured product signal, with a quote that must appear word for word, and an evaluation you can rerun. |
 

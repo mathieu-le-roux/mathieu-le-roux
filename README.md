@@ -36,6 +36,15 @@ Audio → local Whisper transcript → speaker turns → prosody hints → a JSO
 
 `faster-whisper` `diarization` `prosody` `guardrails` `evaluation`
 
+### [birdsong-lab](https://github.com/mathieu-le-roux/birdsong-lab) · open bird detectors, evaluated honestly
+
+BirdNET 3.0 and Perch 2.0 on openly licensed recordings, with a human deciding on each detection.
+
+- **Honest numbers.** Held-out split by observer, calibration and bootstrap confidence intervals. Perch and BirdNET 3.0 are statistically indistinguishable on this sample, and the README says so.
+- **Listening triage.** On 5 hours of synthetic streams, listening to 20% of the minutes finds 92% of the target ones.
+
+`BirdNET` `Perch` `calibration` `bootstrap` `triage`
+
 ### CSM OS · an AI-native operating system for customer success (case study)
 
 Built in about three months, around my own book of enterprise accounts. Every weekday at 08:00 it reads 14 types of sources, rebuilds one dated context per account and prepares the day: briefs, drafts and decks. Routines, roles and skills, not one big prompt.

@@ -4,6 +4,11 @@
 
 Principal Customer Success Manager at LinkedIn, in Paris. I deploy AI products with large enterprises across EMEA, from the first pilot to the renewal. For more than ten years I have worked where customers meet AI: conversational AI at iAdvize, a speech-to-text feedback pipeline at Google, a Voice of Customer program built from zero at Qonto. I build what I need to do that job well. This is where the public part lives.
 
+<p align="center">
+<a href="https://github.com/mathieu-le-roux/ai-deployment-success-lab"><img src="https://raw.githubusercontent.com/mathieu-le-roux/ai-deployment-success-lab/main/docs/02-eval-bench.png" alt="Evaluation bench: five models compared against gates fixed before the runs, verdict NO GO for all" width="100%"></a><br>
+<sub>From the lab: five models, 40 cases, gates fixed before the first run. No model clears the gate, so the verdict is NO GO.</sub>
+</p>
+
 ---
 
 ## Selected work
